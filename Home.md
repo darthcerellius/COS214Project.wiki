@@ -10,3 +10,4 @@ Here are a few ground rules for this repository:
 * In theory, there should be no merge conflicts, but if there are, then we must hold a meeting to try and resolve it.
 * Before pushing to the "master" branch, we should all agree that the code is ready to be pushed onto that branch.
 * Please make sure to not upload any files other than source code or data files. There is a .gitignore file to prevent adding files that should not be added
+* All functions must be documented formally using Doxygen. They will mark us on that.
