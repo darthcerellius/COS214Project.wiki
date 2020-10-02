@@ -11,3 +11,4 @@ Here are a few ground rules for this repository:
 * Before pushing to the "master" branch, we should all agree that the code is ready to be pushed onto that branch.
 * Please make sure to not upload any files other than source code or data files. There is a .gitignore file to prevent adding files that should not be added
 * All functions and classes must be documented formally using Doxygen. They will mark us on that.
+* Please push as often as possible. Don't make huge changes, and then push. If there is a merge conflict, small changes are easier to resolve.
